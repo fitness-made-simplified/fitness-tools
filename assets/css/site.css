@@ -127,6 +127,7 @@ legend,.lab{font-weight:700;padding:0;margin-bottom:7px;display:block}
 /* film page */
 .film-grid{display:grid;gap:var(--gap)}
 .player{aspect-ratio:16/9;background:#000}
+.player{display:block}.player img{width:100%;height:100%;object-fit:cover}.play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:var(--red);border:4px solid #fff}.play:after{content:"";position:absolute;left:31px;top:20px;border:18px solid transparent;border-left:28px solid #fff;border-right:0}.player:hover .play{background:#c8323d}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .under{font-size:.95rem;margin:10px 0 0}
 .chap{list-style:none;margin:0;padding:0}
