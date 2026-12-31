@@ -1,5 +1,6 @@
 """Writes the three pages. Run: python3 build.py"""
-import json
+import json,hashlib
+V=lambda f:hashlib.md5(open(f,'rb').read()).hexdigest()[:8]  # new link when a file changes, so phones never show an old style
 B='https://fitness-made-simplified.github.io/fitness-tools/'
 COACH='https://fitness-made-simplified.github.io/Transform/'
 def page(path,title,desc,og,body,ld,cur='',js=''):
@@ -24,7 +25,7 @@ def page(path,title,desc,og,body,ld,cur='',js=''):
 <link rel="icon" type="image/png" href="{r}assets/img/logo-64.png">
 <link rel="apple-touch-icon" href="{r}assets/img/logo-192.png">
 <link rel="preload" href="{r}assets/fonts/anton-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{r}assets/css/site.css">
+<link rel="stylesheet" href="{r}assets/css/site.css?v={V("assets/css/site.css")}">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 </head>
 <body>
@@ -40,7 +41,7 @@ def page(path,title,desc,og,body,ld,cur='',js=''):
 <a href="{COACH}">Coaching with Sushant</a><a href="https://www.instagram.com/fitnessmadesimplified/">Instagram</a><a href="https://www.facebook.com/share/1GWK3fsjpJ/">Facebook</a><a href="https://rumble.com/c/c-8002382">Rumble</a><a href="https://www.dailymotion.com/Fitnessmadesimplified">Dailymotion</a>
 <p>This site is general education, not medical advice. If something worries you, or you have a health condition, speak to a doctor before you change your training or food.</p>
 </div></footer>
-{f'<script src="{r}assets/js/{js}"></script>' if js else ''}
+{f'<script src="{r}assets/js/{js}?v={V("assets/js/"+js)}"></script>' if js else ''}
 </body>
 </html>
 '''
