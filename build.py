@@ -37,7 +37,7 @@ def page(path,title,desc,og,body,ld,cur='',js=''):
 {body.replace('@/',r)}
 </main>
 <footer class="foot"><div class="wrap">
-<a href="{COACH}">Coaching with Sushant</a><a href="https://www.instagram.com/fitnessmadesimplified/">Instagram</a><a href="https://www.dailymotion.com/Fitnessmadesimplified">Dailymotion</a>
+<a href="{COACH}">Coaching with Sushant</a><a href="https://www.instagram.com/fitnessmadesimplified/">Instagram</a><a href="https://www.facebook.com/share/1GWK3fsjpJ/">Facebook</a><a href="https://rumble.com/c/c-8002382">Rumble</a><a href="https://www.dailymotion.com/Fitnessmadesimplified">Dailymotion</a>
 <p>This site is general education, not medical advice. If something worries you, or you have a health condition, speak to a doctor before you change your training or food.</p>
 </div></footer>
 {f'<script src="{r}assets/js/{js}"></script>' if js else ''}
