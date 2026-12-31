@@ -40,8 +40,8 @@ a{color:var(--teal2);text-underline-offset:3px}
 .scene.coach>img{height:380px;right:-24px;top:22px}
 .bubble{position:absolute;background:#fff;color:var(--ink);border:var(--line);border-radius:22px;padding:12px 16px;font-weight:700;line-height:1.35;max-width:min(57%,300px)}
 .bubble:after{content:"";position:absolute;width:18px;height:18px;background:#fff;border:var(--line);border-width:0 3px 3px 0;bottom:-11px;transform:rotate(45deg) skew(18deg,18deg)}
-.jack .bubble{right:14px;top:22px}.jack .bubble:after{left:22px}
-.coach .bubble{left:14px;top:22px;max-width:min(53%,265px)}.coach .bubble:after{right:26px}
+.jack .bubble{right:14px;top:22px}.jack .bubble:after{left:-12px;bottom:auto;top:calc(58% - 9px);border-width:0 0 3px 3px;transform:rotate(45deg) skew(-18deg,-18deg)}
+.coach .bubble{left:14px;top:22px;max-width:min(53%,265px)}.coach .bubble:after{right:-12px;bottom:auto;top:calc(52% - 9px);border-width:3px 3px 0 0;transform:rotate(45deg) skew(-18deg,-18deg)}
 
 .btn{display:inline-block;background:var(--yel);color:var(--ink);border:var(--line);font:700 1.05rem/1.2 Poppins,sans-serif;padding:15px 22px;text-decoration:none;cursor:pointer;border-radius:4px}
 .btn:hover{background:#ffd672}.btn:active{transform:translateY(2px)}
@@ -149,7 +149,7 @@ legend,.lab{font-weight:700;padding:0;margin-bottom:7px;display:block}
  .cast .pic .ten{width:230px!important;margin-left:-115px!important;top:12px!important}
  section{padding:60px 0}
  .hero{padding:44px 0 54px}.strip{grid-template-columns:1fr 1fr}
- .scene{height:390px}.scene.jack>img{height:560px;left:-70px;top:26px}.scene.coach>img{height:600px;right:0;top:26px}
+ .scene{height:390px}.scene.jack>img{height:560px;left:-70px;top:26px}.scene.coach>img{height:600px;right:-28px;top:26px}
  .bubble{font-size:1.2rem;padding:16px 20px}.jack .bubble{right:20px;top:26px}.coach .bubble{left:22px;top:26px}
  .duo,.tool,.fix{grid-template-columns:1fr 1fr}.card .art{height:300px}
  .cast{grid-template-columns:repeat(3,1fr)}.cast .panel{grid-template-columns:1fr;grid-template-rows:230px 1fr}.cast .pic{border-right:0;border-bottom:var(--line)}
